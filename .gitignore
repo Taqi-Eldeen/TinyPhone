@@ -1,0 +1,24 @@
+# PRIVATE: phone backups hold the IMEI and the maker's software. Never publish them.
+backup/
+*backup*.bin
+brom.bin
+gpio_mode.bin
+
+# Other people's projects, see the README for links
+mediatek_flash/
+mtkflash/
+
+# Built or temporary files
+*.bin
+*.elf
+*.o
+*.png
+obj/
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Early versions and leftovers
+firmware/old/
+firmware/font.h
