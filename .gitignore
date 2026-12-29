@@ -13,6 +13,7 @@ mtkflash/
 *.elf
 *.o
 *.png
+!screenshots/*.png
 obj/
 __pycache__/
 *.pyc

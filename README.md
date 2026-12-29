@@ -6,6 +6,64 @@ TinyPhone is a custom system for a phone sold as a Nokia 105 (TA-1034). Inside, 
 
 It has been tested on one phone. Phones sold under the same name can have different hardware, so use it at your own risk. This project is not connected to Nokia, HMD or MediaTek.
 
+## Screenshots
+
+These were taken in the project's emulator, at twice the phone's 128×160 resolution.
+
+**Home screen**
+
+<p>
+  <img src="screenshots/home-day.png" width="128" alt="Day" title="Day">
+  <img src="screenshots/home-dusk.png" width="128" alt="Dusk" title="Dusk">
+  <img src="screenshots/home-night.png" width="128" alt="Night" title="Night">
+  <img src="screenshots/home-aurora.png" width="128" alt="Aurora, light clock" title="Aurora, light clock">
+  <img src="screenshots/home-ocean.png" width="128" alt="Ocean, clock with hands" title="Ocean, clock with hands">
+  <img src="screenshots/home-forest.png" width="128" alt="Forest" title="Forest">
+  <img src="screenshots/home-city.png" width="128" alt="City, tall clock" title="City, tall clock">
+  <img src="screenshots/home-desert.png" width="128" alt="Desert" title="Desert">
+  <img src="screenshots/home-space.png" width="128" alt="Space" title="Space">
+  <img src="screenshots/home-waves.png" width="128" alt="Waves" title="Waves">
+</p>
+
+**Menu and settings**
+
+<p>
+  <img src="screenshots/menu-1.png" width="128" alt="Page 1" title="Page 1">
+  <img src="screenshots/menu-2.png" width="128" alt="Page 2" title="Page 2">
+  <img src="screenshots/menu-3.png" width="128" alt="Page 3" title="Page 3">
+  <img src="screenshots/menu-light.png" width="128" alt="Light theme" title="Light theme">
+  <img src="screenshots/home-editor.png" width="128" alt="Home screen editor" title="Home screen editor">
+  <img src="screenshots/settings.png" width="128" alt="Settings" title="Settings">
+  <img src="screenshots/text-styles.png" width="128" alt="Text styles" title="Text styles">
+  <img src="screenshots/settings-light.png" width="128" alt="Settings, light" title="Settings, light">
+</p>
+
+**Games**
+
+<p>
+  <img src="screenshots/snake.png" width="128" alt="Snake" title="Snake">
+  <img src="screenshots/blocks.png" width="128" alt="Blocks" title="Blocks">
+  <img src="screenshots/2048.png" width="128" alt="2048" title="2048">
+  <img src="screenshots/bricks.png" width="128" alt="Bricks" title="Bricks">
+  <img src="screenshots/mines.png" width="128" alt="Mines" title="Mines">
+  <img src="screenshots/noughts.png" width="128" alt="Noughts" title="Noughts">
+  <img src="screenshots/pairs.png" width="128" alt="Pairs" title="Pairs">
+  <img src="screenshots/dice.png" width="128" alt="Dice" title="Dice">
+</p>
+
+**Tools**
+
+<p>
+  <img src="screenshots/calculator.png" width="128" alt="Calculator" title="Calculator">
+  <img src="screenshots/calendar-light.png" width="128" alt="Calendar" title="Calendar">
+  <img src="screenshots/world.png" width="128" alt="World clock" title="World clock">
+  <img src="screenshots/alarm.png" width="128" alt="Alarm" title="Alarm">
+  <img src="screenshots/notes.png" width="128" alt="Notes" title="Notes">
+  <img src="screenshots/convert.png" width="128" alt="Converter" title="Converter">
+  <img src="screenshots/days-until.png" width="128" alt="Days until" title="Days until">
+  <img src="screenshots/stopwatch.png" width="128" alt="Stopwatch" title="Stopwatch">
+</p>
+
 ## Set up the PC (Linux)
 
 You need clang, lld, llvm and Python 3.
